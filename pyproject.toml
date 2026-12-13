@@ -24,7 +24,9 @@ select = ["E4", "E9", "F", "I"]
 dev = ["scikit-build-core>=0.10", "pybind11>=2.12", "setuptools>=77", "wheel", "pytest>=8", "ruff", "warp-lang>=1.16"]
 
 [tool.uv]
-constraint-dependencies = ["filelock>=4.2.1"]
+# Resolve the workspace for Linux/Windows CUDA deployment targets.
+environments = ["sys_platform == 'linux' or sys_platform == 'win32'"]
+constraint-dependencies = ["filelock>=4.2.1", "torch==2.14.1+cu130"]
 
 [tool.uv.workspace]
 members = ["robot_controllers", "robot_pipeline", "robot_viz"]

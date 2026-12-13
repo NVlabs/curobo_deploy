@@ -66,9 +66,9 @@ uv sync --locked --all-extras --no-install-workspace --inexact
 ```
 
 Workspace packages are built through the CMake workflow below. `--inexact`
-retains separately provisioned SDK packages and native bindings. The lock selects
-CUDA 13 PyTorch wheels on Linux/Windows. It pins registry distributions; the
-editable SceneFields checkout and native cuRobo/GraspGenX source revisions,
+retains separately provisioned SDK packages and native bindings. The lock resolves
+Linux/Windows CUDA targets and pins PyTorch to `2.14.1+cu130`. It pins registry
+distributions; the editable SceneFields checkout and native cuRobo/GraspGenX source revisions,
 CUDA/TensorRT system libraries, models and exported assets are managed separately.
 Run `uv lock` after changing dependency metadata, then commit `uv.lock` with it.
 
