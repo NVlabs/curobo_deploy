@@ -1,0 +1,49 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: Apache-2.0
+
+[build-system]
+requires = [
+  "scikit-build-core>=0.10",
+  "pybind11>=2.12",
+]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "robot-pipeline"
+version = "0.1.0"
+description = "GPU-native perception, planning, grasping, and robot task deployment"
+readme = { text = "Native robot deployment runtime, operator UI, calibration, and recording. See the robot_pipeline package docstring for usage and interfaces.", content-type = "text/plain" }
+license = { text = "Apache-2.0" }
+authors = [{ name = "NVIDIA Corporation" }]
+requires-python = ">=3.11"
+dependencies = [
+  "robot-controllers>=0.1,<0.2",
+  "scenefields>=0.1.0a0,<0.2",
+  "numpy>=1.24",
+  "PyYAML>=6",
+  "Pillow>=13.0.0",
+]
+
+[project.optional-dependencies]
+viewer = ["robot-viz>=0.1,<0.2"]
+calibration = [
+  "scipy>=1.10",
+]
+export = [
+  "opencv-python-headless>=4.8",
+  "trimesh>=4",
+  "yourdfpy",
+]
+test = ["pytest>=8", "Pillow", "yourdfpy", "torch"]
+
+[project.scripts]
+robot-pipeline-ui = "robot_pipeline.cli.deploy:main"
+robot-camera-calibration = "robot_pipeline.cli.calibrate_native:main"
+
+[tool.scikit-build]
+cmake.build-type = "Release"
+wheel.packages = ["src/robot_pipeline"]
+wheel.license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

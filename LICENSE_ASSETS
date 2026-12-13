@@ -1,0 +1,29 @@
+SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+SPDX-License-Identifier: Apache-2.0
+
+Asset licenses and provenance
+=============================
+
+Paths are relative to the curobo_deploy repository root. The Apache-2.0
+license for NVIDIA code does not replace third-party asset licenses.
+
+NVIDIA-authored assets (Apache-2.0)
+----------------------------------
+
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+See the top-level LICENSE and the adjacent .license files for:
+
+- hardware/fingertips/ (manufacturing STLs and assembly illustration)
+- robot_controllers/yam_controller/assets/assets/robot_cad_flat_toe_20261110/
+
+Structured configuration files and source manifests carry adjacent .license files.
+
+External robot asset dependencies
+---------------------------------
+
+I2RT robot models and MuJoCo Menagerie visuals are not included in this source
+tree. tools/download_assets.py under robot_controllers/yam_controller/ downloads
+the pinned sources and their MIT licenses into an external robot_assets directory.
+The prepared I2RT-derived model and meshes retain those upstream terms.
+NVIDIA-authored preparation code and deployment configuration use Apache-2.0.
+See robot_controllers/yam_controller/assets/README.md and SOURCE.md.

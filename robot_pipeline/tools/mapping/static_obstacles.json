@@ -1,0 +1,7 @@
+{
+  "frame": "robot_base",
+  "cuboids": [
+    {"name": "calibrated_table", "center": [0.34, -0.24, -0.055], "dimensions": [0.74, 1.67, 0.05]},
+    {"name": "post_negative_y", "camera_index": 0, "base_obstacle": "calibrated_table", "center": [0.005, -0.70, 0.60], "dimensions": [0.05, 0.05, 1.20]}
+  ]
+}

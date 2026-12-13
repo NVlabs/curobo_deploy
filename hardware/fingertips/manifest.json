@@ -1,0 +1,188 @@
+{
+  "schema": "curobo_deploy.printable_fingertips/1",
+  "source_repository": "robot-cad",
+  "source_commit": "47e8d3235b992a4b19549cf7686cd8c1fd4acb6e",
+  "source_commit_date": "2026-11-17",
+  "selected_source_files_clean": true,
+  "source_cad": "flexible_fingers/source_cad/finger_assembly.FCStd",
+  "source_cad_sha256": "4bce0ca813116a4963d529f34eade081b95c9ee511a6e488cfdd129f21a1c997",
+  "source_print_guide": "flexible_fingers/PRINT_AND_ASSEMBLY.txt",
+  "source_print_guide_sha256": "82dbadf1f1e2f4d1c28f233ac3dcc83c015aa741110034ad66216e099e8c2920",
+  "source_validation": "flexible_fingers/VALIDATION.json",
+  "source_validation_sha256": "9bdd39e797265a0d8865abcfa2d6589f945570becff12f68b230319ae8e0a618",
+  "design": "current flat toe, 12-rib TPU, matching rigid base with tapered sidewalls",
+  "units": "millimetres",
+  "placement": "individual parts aligned to the print bed",
+  "quantities": "two of each STL per two-jaw gripper; no mirrored parts",
+  "files": {
+    "stl/finger_base.stl": {
+      "source_path": "flexible_fingers/export/finger_base.stl",
+      "sha256": "4f1310b197ec3650e8de50692c638f9a33392a327b2befa3f78eb46c0ff7f614",
+      "bytes": 3616984,
+      "units": "millimetres",
+      "quantity_per_gripper": 2,
+      "material": "rigid plastic",
+      "triangles": 72338,
+      "bounds_mm": [
+        [
+          -14.366863250732422,
+          -13.47769546508789,
+          1.0000000116860974e-07
+        ],
+        [
+          9.436595916748047,
+          13.5,
+          32.110774993896484
+        ]
+      ],
+      "dimensions_mm": [
+        23.80345916748047,
+        26.97769546508789,
+        32.11077489389648
+      ],
+      "volume_mm3": 10447.570226730144,
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_components": 1,
+      "bed_aligned": true
+    },
+    "stl/mounting_plate.stl": {
+      "source_path": "flexible_fingers/export/mounting_plate.stl",
+      "sha256": "9965af72344eff04ee5f481d0829bca4dac6730832de7268ce93eb7b28218e51",
+      "bytes": 466084,
+      "units": "millimetres",
+      "quantity_per_gripper": 2,
+      "material": "rigid plastic",
+      "triangles": 9320,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.538793563842773,
+          18.179988861083984,
+          30.0
+        ]
+      ],
+      "dimensions_mm": [
+        20.538793563842773,
+        18.179988861083984,
+        30.0
+      ],
+      "volume_mm3": 3952.3222131764583,
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_components": 1,
+      "bed_aligned": true
+    },
+    "stl/fingertip.stl": {
+      "source_path": "flexible_fingers/export/fingertip.stl",
+      "sha256": "1941d3ff20e9cbcf3e5c0c21f58a29f9f771f50e8559b0bd00258964a2d2dc26",
+      "bytes": 42024984,
+      "units": "millimetres",
+      "quantity_per_gripper": 2,
+      "material": "TPU (source specifies Overture TPU)",
+      "triangles": 840498,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          24.91345977783203,
+          81.44847869873047,
+          20.0
+        ]
+      ],
+      "dimensions_mm": [
+        24.91345977783203,
+        81.44847869873047,
+        20.0
+      ],
+      "volume_mm3": 21182.58390430784,
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_components": 1,
+      "bed_aligned": true
+    },
+    "stl/toe_shoe.stl": {
+      "source_path": "flexible_fingers/export/toe_shoe.stl",
+      "sha256": "fb55b705036b5d864217200d40f34116869326c3acfc407ccf3b491f466e77c2",
+      "bytes": 9182284,
+      "units": "millimetres",
+      "quantity_per_gripper": 2,
+      "material": "rigid plastic",
+      "triangles": 183644,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.299999237060547,
+          22.700000762939453,
+          30.0
+        ]
+      ],
+      "dimensions_mm": [
+        20.299999237060547,
+        22.700000762939453,
+        30.0
+      ],
+      "volume_mm3": 5664.564972386113,
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_components": 1,
+      "bed_aligned": true
+    },
+    "assembly_exploded.png": {
+      "source_path": "flexible_fingers/images/assembly_exploded.png",
+      "sha256": "28ebbe704ab0c0bce6cf291b555b76928fa8e3015cafaf38e2c1af935bf5f790",
+      "bytes": 104548
+    }
+  },
+  "validation": {
+    "loader": "trimesh",
+    "loader_version": "5.1.1",
+    "timestamp_utc": "2026-11-17T20:03:30.767426+00:00",
+    "sha256_matches_source_validation": true,
+    "finite_vertices": true,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "single_component_each": true,
+    "bed_aligned": true,
+    "physical_print_tested_by_this_import": false,
+    "loaded_strength_tested_by_this_import": false,
+    "slicer_settings_qualified": false
+  },
+  "assembly": {
+    "jaw_face_to_toe_mm": 119,
+    "tpu_thickness_mm": 20,
+    "straight_tpu_contact_mm": 45.4,
+    "saved_closed_pose_shoe_overlap_mm": 3.9,
+    "source_cad_check": {
+      "extra_opening_one_jaw_mm": 5,
+      "nominal_shoe_clearance_mm": 1.1
+    },
+    "jaw_limit": "establish from actual printed assembly clearance",
+    "fasteners_per_gripper": {
+      "M3x16_ISO7380_1_button_head": 8,
+      "M3x28_ISO7380_1_button_head": 6,
+      "M3_DIN934_hex_nut": 14,
+      "jaw_fasteners": "reuse original"
+    }
+  },
+  "runtime_geometry": {
+    "source_manifest": "robot_controllers/yam_controller/assets/assets/robot_cad_flat_toe_20261110/source_manifest.json",
+    "source_cad_sha256": "7ce1d14b9e248b2c34c9b99b9bac8a62f9fc6591033bc52d550d72ea637dd1ca",
+    "uses_same_cad_revision": false,
+    "difference": "The runtime snapshot predates the November 17 rigid-base sidewall taper. Upstream records TPU, plate, toe, socket mating faces and fastener region as unchanged by this taper."
+  },
+  "license": "Apache-2.0",
+  "copyright": "Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved."
+}

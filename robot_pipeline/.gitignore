@@ -1,0 +1,22 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: Apache-2.0
+
+/.venv/
+/build/
+/state/
+/imgui.ini
+/.pytest_cache/
+/.ruff_cache/
+__pycache__/
+*.py[cod]
+*.so
+*.engine
+*.plan
+*.onnx
+*.cubin
+*.bin
+
+/artifacts/*
+!/artifacts/README.md
+!/artifacts/manifest.json
+!/artifacts/manifest.json.license

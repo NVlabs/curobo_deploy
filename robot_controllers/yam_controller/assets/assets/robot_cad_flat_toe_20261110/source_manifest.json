@@ -1,0 +1,365 @@
+{
+  "source_cad": "../source_cad/finger_assembly.FCStd",
+  "source_cad_sha256": "7ce1d14b9e248b2c34c9b99b9bac8a62f9fc6591033bc52d550d72ea637dd1ca",
+  "units": "metres",
+  "frame": "RightLowProfileAssembly / original assembled CAD origin",
+  "cad_to_mesh_matrix": [
+    [
+      0.001,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0.001,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0.001,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "mesh_origin_xyz_m": [
+    0,
+    0,
+    0
+  ],
+  "mesh_origin_rpy_rad": [
+    0,
+    0,
+    0
+  ],
+  "placements_baked_into_vertices": true,
+  "independent_part_recentering": false,
+  "linear_deflection_mm": 0.05,
+  "angular_deflection_rad": 0.1,
+  "hardware_included": false,
+  "saved_left_assembly_transform_in_shared_frame": [
+    [
+      -1.0,
+      -1.2246467991473532e-16,
+      0.0,
+      0.021473190867190687
+    ],
+    [
+      1.2246467991473532e-16,
+      -1.0,
+      0.0,
+      -0.002
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "saved_closed_pose_rigid_shoe_interference_m": 0.0039,
+  "parts": {
+    "base_mount": {
+      "source_objects": [
+        "LowProfileFingerBody",
+        "LowProfileMountPlate"
+      ],
+      "source_shape_placement_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "tessellation": {
+        "linear_deflection_mm": 0.05,
+        "angular_deflection_rad": 0.1,
+        "relative_volume_error": 1.217453693759812e-05
+      },
+      "visual": {
+        "file": "meshes/visual/base_mount.stl",
+        "sha256": "7a97c6e77a94e95ef4c0fe719699dabad5c9e08826a015dfe3c5fead154ada8a",
+        "vertices": 18323,
+        "triangles": 36702,
+        "connected_components": 2,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_m3": 1.4655362877971745e-05,
+        "bounds_m": [
+          [
+            -0.014366863295435905,
+            -0.013500000350177288,
+            -0.02199999988079071
+          ],
+          [
+            0.009436596184968948,
+            0.016499999910593033,
+            0.01929076388478279
+          ]
+        ]
+      },
+      "convex_collision": {
+        "file": "meshes/collision/base_mount_convex.stl",
+        "sha256": "437be9404755f6301756ef432d699b7e77b03340f0b718ab2303b1c3090d4034",
+        "vertices": 3202,
+        "triangles": 6400,
+        "connected_components": 1,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_m3": 2.6053157926707633e-05,
+        "bounds_m": [
+          [
+            -0.014366863295435905,
+            -0.013500000350177288,
+            -0.02199999988079071
+          ],
+          [
+            0.009436596184968948,
+            0.016499999910593033,
+            0.01929076388478279
+          ]
+        ],
+        "maximum_visual_vertex_outside_distance_m": 6.938893903907228e-18,
+        "hull_to_visual_volume_ratio": 1.7777217898758237
+      },
+      "CAD_bounds_m": [
+        [
+          -0.014366863324659494,
+          -0.01350000010000001,
+          -0.0220000001
+        ],
+        [
+          0.00943659563359535,
+          0.016500000100000006,
+          0.01929076383624055
+        ]
+      ],
+      "maximum_mesh_to_CAD_bound_error_m": 5.51373597820759e-10
+    },
+    "tpu_finger": {
+      "source_objects": [
+        "LowProfileTPU"
+      ],
+      "source_shape_placement_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -6.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          20.110775531318637
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "tessellation": {
+        "linear_deflection_mm": 0.05,
+        "angular_deflection_rad": 0.1,
+        "relative_volume_error": 6.618454706474487e-05
+      },
+      "visual": {
+        "file": "meshes/visual/tpu_finger.stl",
+        "sha256": "82961548cf49e5585a8182e998dca85a71ef85ccad401e43b0c917ce97e1d227",
+        "vertices": 144935,
+        "triangles": 289930,
+        "connected_components": 1,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_m3": 2.1183708083002795e-05,
+        "bounds_m": [
+          [
+            -0.014366863295435905,
+            -0.010999999940395355,
+            -0.08368922770023346
+          ],
+          [
+            0.01054659578949213,
+            0.008999999612569809,
+            -0.0022407479118555784
+          ]
+        ]
+      },
+      "convex_collision": {
+        "file": "meshes/collision/tpu_finger_convex.stl",
+        "sha256": "1247f1a74d940b3e8749360e5f9bde2dccf5d2d5c7b135ae0e54c52bc681d550",
+        "vertices": 7773,
+        "triangles": 15542,
+        "connected_components": 1,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_m3": 3.52616176644362e-05,
+        "bounds_m": [
+          [
+            -0.014366863295435905,
+            -0.010999999940395355,
+            -0.08368922770023346
+          ],
+          [
+            0.01054659578949213,
+            0.008999999612569809,
+            -0.0022407479118555784
+          ]
+        ],
+        "maximum_visual_vertex_outside_distance_m": 1.3877787807814457e-17,
+        "hull_to_visual_volume_ratio": 1.6645630465767756
+      },
+      "CAD_bounds_m": [
+        [
+          -0.014366863313928422,
+          -0.011000000100000337,
+          -0.08368922456868136
+        ],
+        [
+          0.010546595533595342,
+          0.0090000001,
+          -0.002240747823623249
+        ]
+      ],
+      "maximum_mesh_to_CAD_bound_error_m": 3.1315521009656067e-09
+    },
+    "toe_shoe": {
+      "source_objects": [
+        "LowProfileToeShoe"
+      ],
+      "source_shape_placement_matrix_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -6.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          20.110775531318637
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "tessellation": {
+        "linear_deflection_mm": 0.025,
+        "angular_deflection_rad": 0.05,
+        "relative_volume_error": 0.0011100109661738987
+      },
+      "visual": {
+        "file": "meshes/visual/toe_shoe.stl",
+        "sha256": "175789348c5640009cb66e3b84b863bf590bd33862e2fa562b746ab70ce59b29",
+        "vertices": 141601,
+        "triangles": 283214,
+        "connected_components": 1,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_m3": 5.661839152183449e-06,
+        "bounds_m": [
+          [
+            -0.007613404653966427,
+            -0.012350000441074371,
+            -0.10388921946287155
+          ],
+          [
+            0.012686595320701599,
+            0.010350000113248825,
+            -0.07388921827077866
+          ]
+        ]
+      },
+      "convex_collision": {
+        "file": "meshes/collision/toe_shoe_convex.stl",
+        "sha256": "5494b4eb4d480e671318c12233b8c70ee22c04ceaed0bd16c18bcd692bfbc5bf",
+        "vertices": 67104,
+        "triangles": 134204,
+        "connected_components": 1,
+        "boundary_or_nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_m3": 8.025481201309007e-06,
+        "bounds_m": [
+          [
+            -0.007613404653966427,
+            -0.012350000441074371,
+            -0.10388921946287155
+          ],
+          [
+            0.012686595320701599,
+            0.010350000113248825,
+            -0.07388921827077866
+          ]
+        ],
+        "maximum_visual_vertex_outside_distance_m": 1.3877787807814457e-17,
+        "hull_to_visual_volume_ratio": 1.4174689505642413
+      },
+      "CAD_bounds_m": [
+        [
+          -0.007613404666404697,
+          -0.012350000103793845,
+          -0.10388922456868141
+        ],
+        [
+          0.012686595533595517,
+          0.01035000010380235,
+          -0.07388922436867341
+        ]
+      ],
+      "maximum_mesh_to_CAD_bound_error_m": 6.097894758583244e-09
+    }
+  },
+  "urdf": {
+    "finger.urdf": "a5508ebe00f4c92ce6c9c0a865452dbf8feb66384db75d33538a602254dbcf0e"
+  }
+}

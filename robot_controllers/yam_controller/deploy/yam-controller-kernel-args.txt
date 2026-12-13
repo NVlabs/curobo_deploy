@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: Apache-2.0
+
+# Ada-specific kernel arguments for reserving physical core 1 and SMT sibling
+# 19. Merge these tokens into GRUB_CMDLINE_LINUX_DEFAULT; do not replace other
+# host-specific arguments.
+isolcpus=domain,managed_irq,1,19 nohz_full=1,19 rcu_nocbs=1,19 irqaffinity=0,2-18,20-35

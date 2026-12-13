@@ -1,0 +1,45 @@
+{
+  "schema": "curobo_deploy.components/1",
+  "components": {
+    "deployment": {
+      "path": "deployment",
+      "purpose": "operator installer and launcher"
+    },
+    "robot_pipeline": {
+      "path": "robot_pipeline",
+      "purpose": "native pick and place, calibration and recording"
+    },
+    "robot_controllers": {
+      "path": "robot_controllers",
+      "purpose": "CPU robot controller, clients and commissioning"
+    },
+    "robot_viz": {
+      "path": "robot_viz",
+      "purpose": "CUDA/OpenGL renderer"
+    }
+  },
+  "external_sources": {
+    "curobo": {
+      "cmake_variable": "ROBOT_PIPELINE_CUROBO_ROOT",
+      "default": "../curobo_dev"
+    },
+    "scenefields": {
+      "cmake_variable": "ROBOT_PIPELINE_SCENEFIELDS_ROOT",
+      "default": "../scenefields"
+    },
+    "graspgenx": {
+      "cmake_variable": "ROBOT_PIPELINE_GRASPGENX_ROOT",
+      "default": "../grasp_datagen/GraspGenX"
+    }
+  },
+  "external_assets": {
+    "yam": {
+      "sources": "robot_controllers/yam_controller/assets/robot_sources.json",
+      "prepare": "robot_controllers/yam_controller/tools/download_assets.py",
+      "default": "../robot_assets/robots/yam",
+      "cmake_variable": "YAM_URDF_PATH"
+    }
+  },
+  "artifacts": "Generate target manifests alongside exported artifacts; see API.md#robot-assets-and-exports",
+  "notices": "THIRD_PARTY_NOTICES.md"
+}

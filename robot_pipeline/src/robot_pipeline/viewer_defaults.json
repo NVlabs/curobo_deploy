@@ -1,0 +1,15 @@
+{
+  "object_score_threshold": 0.5,
+  "robot_score_threshold": 0.2,
+  "object_mask_threshold": 0.34,
+  "robot_mask_threshold": 0.39,
+  "robot_mask_dilation_px": 16,
+  "object_regions": {
+    "19283046": [
+      0.4761904776096344,
+      0.41489362716674805,
+      0.8377976417541504,
+      1.0
+    ]
+  }
+}

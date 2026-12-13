@@ -1,0 +1,171 @@
+<!-- SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- NVIDIA custom fingertip assembly and tool frames added to the downloaded model. -->
+<robot>
+  <link name="right_finger_set">
+    <visual name="right_base_mount">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/base_mount.stl" scale="1 1 1" />
+      </geometry>
+      <material name="robot_cad_white_base_mount">
+        <color rgba="0.9 0.9 0.9 1" />
+      </material>
+    </visual>
+    <collision name="right_base_mount_collision">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/collision/base_mount_convex.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_finger_set">
+    <visual name="left_base_mount">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/base_mount.stl" scale="1 1 1" />
+      </geometry>
+      <material name="robot_cad_white_base_mount">
+        <color rgba="0.9 0.9 0.9 1" />
+      </material>
+    </visual>
+    <collision name="left_base_mount_collision">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/collision/base_mount_convex.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_finger_flex">
+    <visual name="right_tpu_finger">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/tpu_finger.stl" scale="1 1 1" />
+      </geometry>
+      <material name="robot_cad_white_tpu_finger">
+        <color rgba="0.9 0.9 0.9 1" />
+      </material>
+    </visual>
+    <collision name="right_tpu_finger_collision">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/collision/tpu_finger_convex.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="right_toe_shoe">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/toe_shoe.stl" scale="1 1 1" />
+      </geometry>
+      <material name="robot_cad_white_toe_shoe">
+        <color rgba="0.9 0.9 0.9 1" />
+      </material>
+    </visual>
+    <collision name="right_toe_shoe_collision">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/collision/toe_shoe_convex.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="right_tpu_finger_contact_tape">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/tpu_finger_contact_tape.stl" scale="1 1 1" />
+      </geometry>
+      <material name="black_contact_tape">
+        <color rgba="0.012 0.012 0.012 1" />
+      </material>
+    </visual>
+    <visual name="right_toe_shoe_contact_tape">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/toe_shoe_contact_tape.stl" scale="1 1 1" />
+      </geometry>
+      <material name="black_contact_tape">
+        <color rgba="0.012 0.012 0.012 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="left_finger_flex">
+    <visual name="left_tpu_finger">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/tpu_finger.stl" scale="1 1 1" />
+      </geometry>
+      <material name="robot_cad_white_tpu_finger">
+        <color rgba="0.9 0.9 0.9 1" />
+      </material>
+    </visual>
+    <collision name="left_tpu_finger_collision">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/collision/tpu_finger_convex.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_toe_shoe">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/toe_shoe.stl" scale="1 1 1" />
+      </geometry>
+      <material name="robot_cad_white_toe_shoe">
+        <color rgba="0.9 0.9 0.9 1" />
+      </material>
+    </visual>
+    <collision name="left_toe_shoe_collision">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/collision/toe_shoe_convex.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_tpu_finger_contact_tape">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/tpu_finger_contact_tape.stl" scale="1 1 1" />
+      </geometry>
+      <material name="black_contact_tape">
+        <color rgba="0.012 0.012 0.012 1" />
+      </material>
+    </visual>
+    <visual name="left_toe_shoe_contact_tape">
+      <origin xyz="0.014 -0.002 0" rpy="0 0 3.141592653589793" />
+      <geometry>
+        <mesh filename="assets/robot_cad_flat_toe_20261110/meshes/visual/toe_shoe_contact_tape.stl" scale="1 1 1" />
+      </geometry>
+      <material name="black_contact_tape">
+        <color rgba="0.012 0.012 0.012 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ee_link" />
+  <joint name="joint9" type="fixed">
+    <origin xyz="0 0 -0.05" rpy="3.14 0.0 -1.57" />
+    <parent link="gripper" />
+    <child link="ee_link" />
+  </joint>
+  <link name="franka_gripper" />
+  <joint name="franka_gripper_joint" type="fixed">
+    <origin xyz="0 0 -0.005" rpy="3.14 0.0 -1.57" />
+    <parent link="gripper" />
+    <child link="franka_gripper" />
+  </joint>
+  <joint name="right_finger_tip" type="fixed">
+    <origin xyz="-0.027 -0.035 -0.04" rpy="-1.57 1.57 0" />
+    <parent link="tip_right" />
+    <child link="right_finger_set" />
+  </joint>
+  <joint name="left_finger_tip" type="fixed">
+    <origin xyz="-0.035 0.021 -0.04" rpy="1.57 1.57 1.57" />
+    <parent link="tip_left" />
+    <child link="left_finger_set" />
+  </joint>
+  <joint name="right_finger_flexible" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_finger_set" />
+    <child link="right_finger_flex" />
+  </joint>
+  <joint name="left_finger_flexible" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="left_finger_set" />
+    <child link="left_finger_flex" />
+  </joint>
+</robot>

@@ -1,0 +1,31 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: Apache-2.0
+
+[Unit]
+Description=YAM real-time robot controller
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/yam_controller --can can0 --arm --socket /run/yam-controller/control.sock --cpu 1 --rt-priority 80 --strict-rt
+# Strict RT preparation happens before any motor is enabled. The IPC thread is
+# created first and retains this service's housekeeping affinity/SCHED_OTHER.
+# The daemon may retry one pre-motion startup transport timeout after confirmed
+# disable. Other hard faults stay latched; systemd must never restart motion.
+Restart=no
+User=bala
+Group=bala
+RuntimeDirectory=yam-controller
+RuntimeDirectoryMode=0750
+LimitRTPRIO=90
+LimitMEMLOCK=infinity
+AmbientCapabilities=CAP_SYS_NICE
+CapabilityBoundingSet=CAP_SYS_NICE
+NoNewPrivileges=true
+OOMScoreAdjust=-900
+# IPC inherits this housekeeping mask. The RT thread subsequently pins itself
+# to CPU 1. CPU 19 is its SMT sibling and remains idle for this service.
+CPUAffinity=0 2-18 20-35
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,142 @@
+{
+  "schema": "curobo-deploy.robot-sources/1",
+  "sources": {
+    "i2rt_model": "5b72c47239bd056d0fa6c1a39edeb0537c89443c",
+    "i2rt_arm_meshes": "f68b07f9ccf47dbd33b0b2db17f9e8fa0ac5621e",
+    "menagerie": "da76818e269b82289eba39808e2fb91d679d6994"
+  },
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/f68b07f9ccf47dbd33b0b2db17f9e8fa0ac5621e/i2rt/robot_models/arm/yam/assets/base.stl",
+      "bytes": 400084,
+      "sha256": "7d57efce4cd31db5e461e1bc83362943a7dbe0e8e101cdb94c29de0a72f3ff0f",
+      "path": "assets/base.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/f68b07f9ccf47dbd33b0b2db17f9e8fa0ac5621e/i2rt/robot_models/arm/yam/assets/link1.stl",
+      "bytes": 400084,
+      "sha256": "2283bab1300cfdd1a04aaf09503093d7d6d19bf2144abf3429d563b596920903",
+      "path": "assets/link1.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/f68b07f9ccf47dbd33b0b2db17f9e8fa0ac5621e/i2rt/robot_models/arm/yam/assets/link2.stl",
+      "bytes": 400084,
+      "sha256": "4fd4df2916be71391c6c6ea6ffbdb3c270ce67c71c2bb7d42d44736c0be2af98",
+      "path": "assets/link2.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/f68b07f9ccf47dbd33b0b2db17f9e8fa0ac5621e/i2rt/robot_models/arm/yam/assets/link3.stl",
+      "bytes": 400084,
+      "sha256": "5b51658509771514738d0f2271df5f271cd8ae0b6a4bf3787d8463d5ab582593",
+      "path": "assets/link3.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/f68b07f9ccf47dbd33b0b2db17f9e8fa0ac5621e/i2rt/robot_models/arm/yam/assets/link4.stl",
+      "bytes": 232084,
+      "sha256": "f6e980b8064a1396b17e87065de50286abf616f94b55e1ccff92e889218de220",
+      "path": "assets/link4.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/f68b07f9ccf47dbd33b0b2db17f9e8fa0ac5621e/i2rt/robot_models/arm/yam/assets/link5.stl",
+      "bytes": 70484,
+      "sha256": "b32ece2e963cd028d68290a904223826070be52ce8f0988e3ad36bf75be3582f",
+      "path": "assets/link5.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/5b72c47239bd056d0fa6c1a39edeb0537c89443c/i2rt/robot_models/arm/yam/v1/assets/gripper.stl",
+      "bytes": 379584,
+      "sha256": "e0dad958755f0a9d58e6bea4f16fed2849146ae81c0dbd45487aff308cb49e58",
+      "path": "assets/i2rt_official_5b72c47/gripper.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/5b72c47239bd056d0fa6c1a39edeb0537c89443c/i2rt/robot_models/arm/yam/v1/assets/tip_left.stl",
+      "bytes": 1555584,
+      "sha256": "281354d77e4914ccd994b6c71fecce49a91527701f268d318f801769a6913685",
+      "path": "sources/i2rt/tip_left.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/5b72c47239bd056d0fa6c1a39edeb0537c89443c/i2rt/robot_models/arm/yam/v1/assets/tip_right.stl",
+      "bytes": 1555484,
+      "sha256": "070925233d4b742c05c4d5508e951deba5947c2fabfa336a4e33db599c70ac3a",
+      "path": "sources/i2rt/tip_right.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2.stl",
+      "bytes": 524284,
+      "sha256": "5ac61c0313ed00c38655e41681af1b8b307cf8d5ef57209a75f215cea02df754",
+      "path": "assets/menagerie_i2rt_yam/model2.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__2.stl",
+      "bytes": 524284,
+      "sha256": "30dab41f14bae95d737abca3c934eb5d570ab107dff0b40952fbdfb9d07eab79",
+      "path": "assets/menagerie_i2rt_yam/model2__2.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__3.stl",
+      "bytes": 80684,
+      "sha256": "9fd96f5ad387fe7dd96eaa65e386637800e2f5637b6167fbad4ecb37d8598f47",
+      "path": "assets/menagerie_i2rt_yam/model2__3.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__4.stl",
+      "bytes": 80684,
+      "sha256": "33c0e7ef538e2c4473efa9c4ef2a8441b6094b65090b4dec71abe82001d974df",
+      "path": "assets/menagerie_i2rt_yam/model2__4.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__5.stl",
+      "bytes": 524284,
+      "sha256": "09f08e7dead2d6363618471adadb1b94af39e8056676670f3fd21ec06c197b20",
+      "path": "assets/menagerie_i2rt_yam/model2__5.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__6.stl",
+      "bytes": 86284,
+      "sha256": "888b5919d10dbfb59b964c3cafc2ddbdac3b5426e20dd13bcaf4baedd5ee15c9",
+      "path": "assets/menagerie_i2rt_yam/model2__6.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__7.stl",
+      "bytes": 52084,
+      "sha256": "2d64b18f1e70b0460eb53335d340b7c879976a3093ec67b07bcb7245e371a91d",
+      "path": "assets/menagerie_i2rt_yam/model2__7.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__8.stl",
+      "bytes": 524284,
+      "sha256": "db3708da6b14daf3fc9a1909a8325b68f65ff69146cdd20b69a9ddc4ce51f50d",
+      "path": "assets/menagerie_i2rt_yam/model2__8.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__9.stl",
+      "bytes": 52084,
+      "sha256": "74969d09b8b7f75cc984c5c7e5526d2941c6724f48b3efa1fa8730cc7820f4f5",
+      "path": "assets/menagerie_i2rt_yam/model2__9.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/assets/model2__10.stl",
+      "bytes": 524284,
+      "sha256": "b879cc07f547b7a2ac52e428dd206e80a0d4b0e805cb56b9a8230df04a690923",
+      "path": "assets/menagerie_i2rt_yam/model2__10.stl"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/5b72c47239bd056d0fa6c1a39edeb0537c89443c/LICENSE",
+      "bytes": 1073,
+      "sha256": "7cd0a0224a287ebd6c45703eb6623d264c7810f8958d65de8f99e87ccd9f4891",
+      "path": "LICENSE"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/da76818e269b82289eba39808e2fb91d679d6994/i2rt_yam/LICENSE",
+      "bytes": 1070,
+      "sha256": "dc46c3a7dc48221aa783e634d15db0f816ba83ba5cdb77bbaa91525c61c7552f",
+      "path": "assets/menagerie_i2rt_yam/LICENSE"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/i2rt-robotics/i2rt/5b72c47239bd056d0fa6c1a39edeb0537c89443c/i2rt/robot_models/arm/yam/v1/yam.urdf",
+      "path": "sources/i2rt/yam.urdf",
+      "sha256": "5b9ccf966aa353ccf1e82ad6e751b899333fab7c0b4d1071316172201da68c4e",
+      "bytes": 9128
+    }
+  ]
+}

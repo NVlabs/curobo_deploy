@@ -1,0 +1,43 @@
+{
+  "num_cameras": 1,
+  "image_height": 720,
+  "image_width": 1280,
+  "grid_shape": [
+    200,
+    300,
+    300
+  ],
+  "esdf_grid_shape": [
+    100,
+    100,
+    75
+  ],
+  "origin": [
+    0.0,
+    0.0,
+    0.4
+  ],
+  "voxel_size": 0.005,
+  "esdf_voxel_size": 0.02,
+  "truncation_distance": 0.02,
+  "depth_minimum_distance": 0.2,
+  "depth_maximum_distance": 2.0,
+  "minimum_tsdf_weight": 1.0,
+  "adjacent_skip_steps": 1.0,
+  "decay_factor": 0.25,
+  "frustum_decay_factor": 0.95,
+  "block_size": 8,
+  "max_blocks": 100000,
+  "hash_capacity": 262144,
+  "max_visible_blocks_per_integration": 100000,
+  "max_support_pixels_per_block_camera": 64,
+  "accumulator_w_max": 20.0,
+  "color_grid_size": 8,
+  "feature_dim": 4,
+  "feature_block_grid_size": 8,
+  "instance_grid_size": 8,
+  "feature_grid_height": 720,
+  "feature_grid_width": 1280,
+  "feature_channels_per_thread": 4,
+  "feature_integration_kernel": "grouped"
+}

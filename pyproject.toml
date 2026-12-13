@@ -1,0 +1,42 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: Apache-2.0
+
+# Components retain independent package/build metadata in their own directories.
+[tool.ruff]
+target-version = "py310"
+extend-exclude = ["build-*", "build", ".venv"]
+
+[tool.ruff.lint]
+select = ["E4", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+# Source-tree launchers and hardware tools bootstrap paths/environment before imports.
+"robot_pipeline/tools/**/*.py" = ["E402"]
+"robot_pipeline/tests/native/threading_qualification.py" = ["E402"]
+"robot_pipeline/src/robot_pipeline/cli/deploy.py" = ["E402"]
+"deployment/start*.py" = ["E402"]
+"deployment/curobo_launcher/askpass.py" = ["E402"]
+"robot_controllers/yam_controller/tests/*.py" = ["E402"]
+"robot_controllers/yam_controller/tools/motion_viewer.py" = ["E402"]
+
+
+[dependency-groups]
+dev = ["scikit-build-core>=0.10", "pybind11>=2.12", "setuptools>=77", "wheel", "pytest>=8", "ruff", "warp-lang>=1.16"]
+
+[tool.uv]
+constraint-dependencies = ["filelock>=4.2.1"]
+
+[tool.uv.workspace]
+members = ["robot_controllers", "robot_pipeline", "robot_viz"]
+
+[tool.uv.sources]
+robot-controllers = { workspace = true }
+robot-pipeline = { workspace = true }
+robot-viz = { workspace = true }
+scenefields = { path = "../scenefields", editable = true }
+torch = { index = "pytorch-cu130", marker = "sys_platform == 'linux' or sys_platform == 'win32'" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
